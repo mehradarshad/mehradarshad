@@ -1,41 +1,58 @@
+<div align="center">
+
 # Mehrad Arshad
 
-**Python developer · Telegram bots, Mini Apps and bilingual web applications**
+### Independent Software Developer
 
-I build tools for Persian and English speakers. I’m particularly interested in how software handles everyday language, what each person can see in a shared app, and how to test those decisions.
+**Web & Applications · Bots · Automation · Digital Products**
 
-[LinkedIn](https://www.linkedin.com/in/mehrad-arshad/) · [فارسی](#فارسی)
+Building practical software. Turning ideas into working products.
 
-## Selected projects
+`Open to freelance projects` · `Remote collaboration`
 
-### [GameKeeper](https://github.com/mehradarshad/gamekeeper) · Multiplayer games
+</div>
 
-Built a shared Python engine for 14 games playable in Telegram groups and private Mini App rooms. In Fake Artist, players share a canvas while the server keeps the drawing prompt out of the fake artist’s view.
+---
 
-[Room logic](https://github.com/mehradarshad/gamekeeper/blob/main/app/services/mini.py) · [Gameplay tests](https://github.com/mehradarshad/gamekeeper/blob/main/tests/test_mini.py) · Python, JavaScript, SQLite
+## About Me
 
-### [Dr. Mohseni](https://github.com/mehradarshad/dr-mohseni) · Group moderation
+I'm an independent software developer focused on building practical digital solutions for businesses, startups, and online communities. My current project experience includes websites, interactive web applications, Telegram bots, and gaming Mini Apps.
 
-Designed a Persian command parser that distinguishes a casual sentence about cake from a request to kick a member. Admins can preview a rule, confirm an action and review moderation records. Offline tests simulate Telegram updates, including repeated confirmations.
+I care about usability, clean interfaces, functionality, and dependable delivery. I'm continuously developing my technical capabilities and open to new project opportunities.
 
-[Architecture](https://github.com/mehradarshad/dr-mohseni/blob/main/docs/architecture.md) · [Regression tests](https://github.com/mehradarshad/dr-mohseni/blob/main/tests/integration/test_regressions.py) · Python, python-telegram-bot, SQLite, Docker
+## Project Experience
 
-### [Nova Optic](https://github.com/mehradarshad/nova-optic) · Bilingual catalogue
+- **Web Development** — Business websites and interactive web applications.
+- **Bot Development** — Telegram bots, Mini Apps, and group management tools.
+- **Interactive Applications** — Game interfaces and digital experiences.
+- **Software Prototyping** — Turning ideas into functional prototypes.
 
-Created a portfolio demo for a fictional equipment company. A Python build generates Persian and English pages from the same product data. Visitors can search for `PV-16` or `pv۱۶`, compare models and hide identical specifications, even in the offline preview.
+## Development Interests
 
-[Search engine](https://github.com/mehradarshad/nova-optic/blob/main/src/search-engine.js) · [Comparison view](https://github.com/mehradarshad/nova-optic/blob/main/src/comparison.js) · Python, JavaScript, HTML, CSS
+Areas I'm actively exploring for future projects:
 
-## فارسی
+| Applications & Products | Automation & Integrations |
+| :--- | :--- |
+| Mobile & desktop applications | AI agents & intelligent chatbots |
+| SaaS platforms & MVPs | Business & workflow automation |
+| E-commerce & management systems | API & software integration |
+| Dashboards & browser extensions | Data processing & automation |
+| Game development | Custom software solutions |
 
-<div dir="rtl">
+## Let's Work Together
 
-من مهراد ارشد هستم، توسعه‌دهندهٔ پایتون. روی ربات‌ها و مینی‌اپ‌های تلگرام و وب‌سایت‌های فارسی و انگلیسی کار می‌کنم. در پروژه‌هایم به پشتیبانی از شیوه‌های مختلف نوشتن فارسی، حریم خصوصی کاربران و آزمون خودکار اهمیت می‌دهم.
+I'm open to freelance projects, remote opportunities, and collaborations with businesses and startups.
 
-- [گیم‌کیپر](https://github.com/mehradarshad/gamekeeper/blob/main/README_FA.md) برای اجرای ۱۴ بازی با نقش‌های خصوصی و نقاشی مشترک در تلگرام
-- [دکتر محسنی](https://github.com/mehradarshad/dr-mohseni/blob/main/docs/README.fa.md) برای مدیریت گروه، آزمایش قوانین و بررسی سابقهٔ اقدامات مدیران
-- [نوا اپتیک](https://github.com/mehradarshad/nova-optic/blob/main/README_FA.md) نمونه‌کار طراحی کاتالوگ دوزبانه با جست‌وجو، مقایسهٔ مدل‌ها و پیش‌نمایش آفلاین
+<!-- Replace the placeholders below with verified contact details, then remove the comment markers around the links.
+[LinkedIn](YOUR_LINKEDIN_URL) · [Email](mailto:YOUR_WORK_EMAIL)
+-->
 
-[ارتباط در لینکدین](https://www.linkedin.com/in/mehrad-arshad/)
+<!-- Add selected project links here when the repositories are ready for public release. -->
+
+---
+
+<div align="center">
+
+**Ideas into software. Software into value.**
 
 </div>
