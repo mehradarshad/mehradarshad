@@ -1,58 +1,34 @@
-<div align="center">
-
 # Mehrad Arshad
 
-### Independent Software Developer
+**Independent software developer · Python & JavaScript**
 
-**Web & Applications · Bots · Automation · Digital Products**
+I build bilingual websites, Telegram bots and Mini Apps. I work with businesses that need searchable product catalogues and communities that want to automate group tasks.
 
-Building practical software. Turning ideas into working products.
+[**Try my live catalogue**](https://optic-novin.mehradarshad.workers.dev/) · [**Discuss a freelance project on LinkedIn**](https://www.linkedin.com/in/mehrad-arshad/)
 
-`Open to freelance projects` · `Remote collaboration`
+## Selected projects
 
-</div>
+<table>
+  <tr>
+    <td width="38%"><a href="https://optic-novin.mehradarshad.workers.dev/"><img src="https://raw.githubusercontent.com/mehradarshad/nova-optic/main/docs/cover.png" alt="Nova Optic product comparison"></a></td>
+    <td><strong>Nova Optic · Bilingual product catalogue</strong><br><br>Search 48 sample devices across 24 brands in English or Persian. Compare two models side by side or browse the entire catalogue offline.<br><br><a href="https://optic-novin.mehradarshad.workers.dev/">Live demo</a> · <a href="https://github.com/mehradarshad/nova-optic">Source</a></td>
+  </tr>
+  <tr>
+    <td width="38%"><a href="https://github.com/mehradarshad/gamekeeper"><img src="https://raw.githubusercontent.com/mehradarshad/gamekeeper/main/docs/cover.png" alt="GameKeeper game selection"></a></td>
+    <td><strong>GameKeeper · Telegram Mini App</strong><br><br>A game host for 1–20 players. Friends can play 14 games in English or Persian, share a drawing canvas and keep private roles hidden.<br><br><a href="https://github.com/mehradarshad/gamekeeper/blob/main/tests/test_mini.py">Room tests</a> · <a href="https://github.com/mehradarshad/gamekeeper">Source</a></td>
+  </tr>
+  <tr>
+    <td width="38%"><a href="https://github.com/mehradarshad/dr-mohseni"><img src="https://raw.githubusercontent.com/mehradarshad/dr-mohseni/main/docs/cover.png" alt="Dr. Mohseni distinguishing conversation from commands"></a></td>
+    <td><strong>Dr. Mohseni · Telegram moderation bot</strong><br><br>Admins can preview a rule, confirm a moderation action and review the log. The bot distinguishes Persian conversation from commands.<br><br><a href="https://github.com/mehradarshad/dr-mohseni/blob/main/docs/commands.md">Commands</a> · <a href="https://github.com/mehradarshad/dr-mohseni">Source</a></td>
+  </tr>
+</table>
 
----
+## Tools I use
 
-## About Me
+- **Web** · JavaScript, HTML, CSS, right-to-left and left-to-right layouts
+- **Bots and automation** · Python, Telegram Bot API, SQLite
+- **Testing and deployment** · pytest, GitHub Actions, Docker
 
-I'm an independent software developer focused on building practical digital solutions for businesses, startups, and online communities. My current project experience includes websites, interactive web applications, Telegram bots, and gaming Mini Apps.
+## Freelance work
 
-I care about usability, clean interfaces, functionality, and dependable delivery. I'm continuously developing my technical capabilities and open to new project opportunities.
-
-## Project Experience
-
-- **Web Development** — Business websites and interactive web applications.
-- **Bot Development** — Telegram bots, Mini Apps, and group management tools.
-- **Interactive Applications** — Game interfaces and digital experiences.
-- **Software Prototyping** — Turning ideas into functional prototypes.
-
-## Development Interests
-
-Areas I'm actively exploring for future projects:
-
-| Applications & Products | Automation & Integrations |
-| :--- | :--- |
-| Mobile & desktop applications | AI agents & intelligent chatbots |
-| SaaS platforms & MVPs | Business & workflow automation |
-| E-commerce & management systems | API & software integration |
-| Dashboards & browser extensions | Data processing & automation |
-| Game development | Custom software solutions |
-
-## Let's Work Together
-
-I'm open to freelance projects, remote opportunities, and collaborations with businesses and startups.
-
-<!-- Replace the placeholders below with verified contact details, then remove the comment markers around the links.
-[LinkedIn](YOUR_LINKEDIN_URL) · [Email](mailto:YOUR_WORK_EMAIL)
--->
-
-<!-- Add selected project links here when the repositories are ready for public release. -->
-
----
-
-<div align="center">
-
-**Ideas into software. Software into value.**
-
-</div>
+Available for remote projects. [Message me on LinkedIn](https://www.linkedin.com/in/mehrad-arshad/) with what you want to build, who will use it and the task it should make easier.
